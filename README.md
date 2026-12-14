@@ -12,9 +12,9 @@ Outside of client work, I built **Study Buddy**, my final year project: an AI-po
 
 ## 🔭 Currently
 
-- 📊 Learning data engineering fundamentals through **ALX** — Apache Airflow, DAGs, and pipeline design
+- 📊 Learning data engineering fundamentals through **ALX**: Apache Airflow, DAGs, and pipeline design
 - 🏗️ Refining the architecture of **Study Buddy**, my AI-powered adaptive learning platform
-- 💰 Exploring how tech + investing intersect — NSE, crypto, and building toward long-term financial independence
+- 💰 Exploring how tech + investing intersect i.e NSE, crypto, and building toward long-term financial independence
 - 🤝 Open to remote roles and collaborations in Python, data, and AI/ML
 
 ### 🛠️ Tech I work with
@@ -37,7 +37,7 @@ A mobile app with a one-time paid unlock via Stripe, Cloud Functions in JavaScri
 
 ### 📫 Reach me
 
-- LinkedIn: *www.linkedin.com/in/michelle-jemator-a733b6253*
+- LinkedIn: *www.linkedin.com/in/michelle-jemator-yatoi*
 - Email: *yatoijema@gmail.com*
 
 ---
